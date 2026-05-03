@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4&nbsp; Chapter 4 — Cost, Constraint, and Commitment – Opportunity Language</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter-05.html" rel="next">
+<link href="./chapter-03.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-04.html">Part II — Opportunity Evaluation</a></li><li class="breadcrumb-item"><a href="./chapter-04.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4 — Cost, Constraint, and Commitment</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Opportunity Language</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — Opportunity Orientation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Chapter 1 — Signal, Opening, and Opportunity</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 2 — Direction, Relevance, and Strategic Fit</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3 — Context, Timing, and Window</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — Opportunity Evaluation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4 — Cost, Constraint, and Commitment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 5 — Risk, Uncertainty, and Downside</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Chapter 6 — Upside, Leverage, and Compounding Value</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III — Opportunity Comparison</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Chapter 7 — Alternatives, Trade-Offs, and Opportunity Cost</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 8 — Priority, Sequence, and Opportunity Portfolio</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 9 — False Opportunity, Trap, and Distraction</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part IV — Opportunity Creation and Access</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 10 — Access, Position, and Entry Point</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 11 — Option Creation and Small Experiments</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 12 — Evidence, Confidence, and Validation</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part V — Opportunity Decision and Action</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 13 — Decision, Bet, and Commitment</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Chapter 14 — Execution, Feedback, and Adaptation</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Chapter 15 — Capture, Asset, and Scaling</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part VI — Opportunity Intelligence System</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Chapter 16 — Reversibility, Exit, and Loss Control</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Chapter 17 — Opportunity Memory and Pattern Recognition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Chapter 18 — The Opportunity Loop</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./appendices.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Appendices</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#opening-thesis" id="toc-opening-thesis" class="nav-link active" data-scroll-target="#opening-thesis"><span class="header-section-number">4.0.1</span> Opening Thesis</a></li>
+  <li><a href="#core-problem" id="toc-core-problem" class="nav-link" data-scroll-target="#core-problem"><span class="header-section-number">4.0.2</span> Core Problem</a></li>
+  <li><a href="#conceptual-framework" id="toc-conceptual-framework" class="nav-link" data-scroll-target="#conceptual-framework"><span class="header-section-number">4.0.3</span> Conceptual Framework</a></li>
+  <li><a href="#distinctions" id="toc-distinctions" class="nav-link" data-scroll-target="#distinctions"><span class="header-section-number">4.0.4</span> Distinctions</a></li>
+  <li><a href="#opportunity-vocabulary" id="toc-opportunity-vocabulary" class="nav-link" data-scroll-target="#opportunity-vocabulary"><span class="header-section-number">4.0.5</span> Opportunity Vocabulary</a></li>
+  <li><a href="#sentence-patterns" id="toc-sentence-patterns" class="nav-link" data-scroll-target="#sentence-patterns"><span class="header-section-number">4.0.6</span> Sentence Patterns</a></li>
+  <li><a href="#diagnostic-questions" id="toc-diagnostic-questions" class="nav-link" data-scroll-target="#diagnostic-questions"><span class="header-section-number">4.0.7</span> Diagnostic Questions</a></li>
+  <li><a href="#concrete-examples" id="toc-concrete-examples" class="nav-link" data-scroll-target="#concrete-examples"><span class="header-section-number">4.0.8</span> Concrete Examples</a></li>
+  <li><a href="#chapter-integration" id="toc-chapter-integration" class="nav-link" data-scroll-target="#chapter-integration"><span class="header-section-number">4.0.9</span> Chapter Integration</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-04.html">Part II — Opportunity Evaluation</a></li><li class="breadcrumb-item"><a href="./chapter-04.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4 — Cost, Constraint, and Commitment</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 4 — Cost, Constraint, and Commitment</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<blockquote class="blockquote">
+<p>An opportunity is not free because it is attractive. Every opportunity asks for commitment.</p>
+</blockquote>
+<section id="opening-thesis" class="level3" data-number="4.0.1">
+<h3 data-number="4.0.1" class="anchored" data-anchor-id="opening-thesis"><span class="header-section-number">4.0.1</span> Opening Thesis</h3>
+<p>The language of opportunity is incomplete without a vocabulary for what opportunity demands. In the previous three chapters, we built a framework for seeing, directing attention toward, and establishing relevance and fit. These are enabling conditions. They position us to recognize a potentially valuable configuration of signals in our environment. But recognition is not capture. Between seeing a door and walking through it lies a zone of evaluation that most opportunity literature treats too lightly: the cost of entry.</p>
+<p>The central claim of this chapter is straightforward: every opportunity exacts a price. Not always in money, but always in something finite. The question “What is this opportunity worth?” cannot be answered until we first answer “What does this opportunity cost?” The cost structure of an opportunity determines whether it is viable, whether it is sustainable, and whether it is wise to pursue. A beautiful opportunity that consumes resources you do not have is not an opportunity at all. It is a trap dressed in possibility.</p>
+</section>
+<section id="core-problem" class="level3" data-number="4.0.2">
+<h3 data-number="4.0.2" class="anchored" data-anchor-id="core-problem"><span class="header-section-number">4.0.2</span> Core Problem</h3>
+<p>The core problem this chapter addresses is cost blindness. Human beings are cognitively predisposed to overweight the potential upside of an opportunity and underweight its required commitments. This is not merely a bias of optimists; it is a structural feature of how opportunity signals are processed. The signal arrives as a promise. The cost arrives as a demand. The promise is vivid, narrative, and easy to simulate mentally. The demand is abstract, deferred, and distributed across multiple dimensions.</p>
+<p>Cost blindness manifests in characteristic patterns: the startup founder who calculates only financial capital but ignores personal energy depletion; the graduate applicant who counts tuition but not the psychological cost of sustained rejection; the engineer who joins a promising project without counting the attention cost of context-switching away from deeper work. In each case, the opportunity was real, but the cost analysis was incomplete. The failure was not in seeing the opportunity. The failure was in failing to see what the opportunity demanded in return.</p>
+</section>
+<section id="conceptual-framework" class="level3" data-number="4.0.3">
+<h3 data-number="4.0.3" class="anchored" data-anchor-id="conceptual-framework"><span class="header-section-number">4.0.3</span> Conceptual Framework</h3>
+<p>Cost, in the framework of opportunity language, is any resource that must be expended or committed to pursue an opportunity. It is not synonymous with price. Price is a specific, often monetary, figure. Cost is multidimensional. It includes time, attention, energy, money, identity, relationships, and forgone alternatives. The concept of cost in opportunity evaluation must be broad enough to capture what is actually spent, not merely what is easily measured.</p>
+<p>Constraint is the boundary within which cost must be paid. It is the outer limit of available resources. A constraint answers the question: “What do I have to work with?” Convenience is a preference; constraint is a ceiling. The distinction matters because an inconvenience can be worked around, but a constraint must be respected or transformed.</p>
+<p>Commitment is the act of allocating resources to an opportunity. It is the bridge between evaluation and action. Curiosity samples; commitment invests. Commitment transforms an observer into a participant. The quality of an opportunity cannot be fully known until commitment is made, which creates the fundamental tension of opportunity evaluation: you must commit to learn, but you must learn before you commit. This is not a paradox to be resolved. It is a condition to be managed.</p>
+<p>Resource is any finite asset available for allocation. Resources include time (the most fundamental, because it is irreplaceable), attention (the scarcest, because it is the bottleneck of cognition), energy (physical, emotional, and cognitive), money (fungible but finite), relationships (fragile and time-intensive), and identity (slow to build, costly to change).</p>
+<p>Attention deserves special consideration in this framework. Unlike time, which passes regardless of use, attention is directed. It can be focused or fragmented, invested or wasted. Attention is the resource that converts raw time into productive capacity. An hour of distracted attention is not the same as an hour of focused attention. The cost of an opportunity must therefore be measured not just in hours, but in hours of attention at a certain level of intensity.</p>
+<p>Energy is distinct from attention. It is possible to pay attention while depleted, but the quality of that attention degrades. Energy is the fuel that sustains cognitive performance. Decisions made in low-energy states are systematically different from decisions made in high-energy states. An opportunity that requires sustained high-energy engagement must be evaluated against one’s energy budget, not one’s aspirational energy levels.</p>
+<p>Identity cost is perhaps the most overlooked dimension. Pursuing an opportunity often requires becoming someone different. The software engineer who begins studying for overseas graduate applications is not merely spending time and money. She is also spending the comfort of a known professional identity. She must explain to colleagues, family, and herself why she is no longer content with the path she was on. Identity transitions are costly because they introduce social friction, self-doubt, and the effort of narrative reconstruction.</p>
+</section>
+<section id="distinctions" class="level3" data-number="4.0.4">
+<h3 data-number="4.0.4" class="anchored" data-anchor-id="distinctions"><span class="header-section-number">4.0.4</span> Distinctions</h3>
+<p>The distinction between visible cost and hidden cost is fundamental to cost literacy. Visible costs are the ones that appear on spreadsheets: tuition fees, application deadlines, training program costs. Hidden costs are the ones that accumulate beneath the surface of conscious accounting: the cognitive load of managing multiple application deadlines, the emotional tax of repeated uncertainty, the opportunity cost of time not spent on alternative paths, the relationship strain of prolonged prioritization. A cost analysis that accounts only for visible costs is systematically optimistic.</p>
+<p>Time cost and attention cost are often conflated but should be separated. Time cost is the duration committed; attention cost is the cognitive intensity demanded. Reading a technical paper for two hours costs both time and attention. Waiting in line for two hours costs time but minimal attention. The former depletes; the latter merely passes. When evaluating an opportunity, it is not enough to ask “How long will this take?” One must also ask “How much focus does this require?”</p>
+<p>Money cost versus identity cost tracks a similar asymmetry. Money cost is quantifiable and bounded; you know how much tuition is. Identity cost is diffuse and unbounded; you do not know in advance how much self-narrative reconstruction will be required, or how long it will take to feel authentic in a new role. The underestimation of identity cost is a common source of commitment failure.</p>
+<p>Constraint versus inconvenience: a constraint is a hard boundary on what is possible. An inconvenience is a difficulty that can be managed with additional effort. Not having enough savings to cover a year of study abroad is a constraint. Having to learn a new city’s public transport system is an inconvenience. The error is treating constraints as if they were merely inconveniences, leading to overcommitment; or treating inconveniences as if they were constraints, leading to missed opportunities.</p>
+<p>Commitment versus curiosity: curiosity asks questions; commitment allocates resources. Curiosity is free; commitment has a price. Many people mistake the energy of curiosity for the readiness of commitment. The feeling of excitement about a new project is not the same as the willingness to sacrifice other options for it. The diagnostic question is not “Do I find this interesting?” but “What am I willing to give up for this?”</p>
+<p>Focus versus casual interest parallels this distinction. Focus is attention allocated with intent and sustained over time. Casual interest is attention that can be withdrawn at the first sign of cost. An opportunity that demands focus but receives only casual interest will fail not because the opportunity was bad, but because the resource allocation was insufficient.</p>
+</section>
+<section id="opportunity-vocabulary" class="level3" data-number="4.0.5">
+<h3 data-number="4.0.5" class="anchored" data-anchor-id="opportunity-vocabulary"><span class="header-section-number">4.0.5</span> Opportunity Vocabulary</h3>
+<p>The vocabulary for cost evaluation must include:</p>
+<ul>
+<li><strong>Cost</strong>: the total resource expenditure required to pursue an opportunity.</li>
+<li><strong>Constraint</strong>: the outer boundary of available resources.</li>
+<li><strong>Commitment</strong>: the allocation of resources to an opportunity.</li>
+<li><strong>Allocation</strong>: the distribution of finite resources across opportunities.</li>
+<li><strong>Attention</strong>: directed cognitive capacity, the bottleneck resource.</li>
+<li><strong>Energy</strong>: the fuel for sustained cognitive performance.</li>
+<li><strong>Time</strong>: the irreplaceable substrate of all opportunity pursuit.</li>
+<li><strong>Money</strong>: fungible capital, measurable but not exhaustive.</li>
+<li><strong>Identity cost</strong>: the price of becoming someone different.</li>
+<li><strong>Hidden cost</strong>: cost that is not immediately visible in standard accounting.</li>
+<li><strong>Sunk cost</strong>: resources already committed that should not influence future decisions.</li>
+<li><strong>Resource budget</strong>: the total inventory of available resources for opportunity pursuit.</li>
+</ul>
+</section>
+<section id="sentence-patterns" class="level3" data-number="4.0.6">
+<h3 data-number="4.0.6" class="anchored" data-anchor-id="sentence-patterns"><span class="header-section-number">4.0.6</span> Sentence Patterns</h3>
+<p>The language of cost evaluation is precise and declarative. These patterns train the mind to articulate cost systematically:</p>
+<ul>
+<li>“The cost of this opportunity is…”</li>
+<li>“The constraint I face is…”</li>
+<li>“The hidden cost may be…”</li>
+<li>“This opportunity costs me [resource] in exchange for [benefit].”</li>
+<li>“The commitment required is [level of resource allocation].”</li>
+<li>“The resource allocation is [distribution across dimensions].”</li>
+<li>“The identity cost of this path is…”</li>
+<li>“I am allocating [X] units of [resource] to this opportunity.”</li>
+<li>“This is a constraint, not an inconvenience.”</li>
+<li>“This is a commitment, not mere curiosity.”</li>
+</ul>
+</section>
+<section id="diagnostic-questions" class="level3" data-number="4.0.7">
+<h3 data-number="4.0.7" class="anchored" data-anchor-id="diagnostic-questions"><span class="header-section-number">4.0.7</span> Diagnostic Questions</h3>
+<p>Cost evaluation is operationalized through a set of diagnostic questions that should be asked before any significant opportunity commitment:</p>
+<ol type="1">
+<li><strong>What does this opportunity cost?</strong> — List all resources, not just money.</li>
+<li><strong>What is the hidden cost?</strong> — What is not on the spreadsheet?</li>
+<li><strong>What am I committing?</strong> — How much of my finite resources am I allocating?</li>
+<li><strong>What resource does this demand most?</strong> — Which resource is the bottleneck?</li>
+<li><strong>Is this a constraint or an inconvenience?</strong> — Am I facing a hard boundary or a solvable difficulty?</li>
+<li><strong>What is the identity cost?</strong> — Who must I become to pursue this? What narrative must I revise?</li>
+<li><strong>What is my resource budget?</strong> — What do I have available across all dimensions?</li>
+<li><strong>Am I committing or merely curious?</strong> — Is my interest backed by willingness to sacrifice?</li>
+<li><strong>What am I not doing because I am doing this?</strong> — What is the opportunity cost?</li>
+<li><strong>Can I afford this cost across all dimensions, not just financially?</strong></li>
+</ol>
+</section>
+<section id="concrete-examples" class="level3" data-number="4.0.8">
+<h3 data-number="4.0.8" class="anchored" data-anchor-id="concrete-examples"><span class="header-section-number">4.0.8</span> Concrete Examples</h3>
+<p><strong>Example 1: The Overseas AI Engineering Application.</strong> Applying to a top AI engineering program overseas appears to cost tuition, application fees, and living expenses. These are visible costs. The hidden costs include: six months of intensive technical preparation (GRE, TOEFL, coding assessments), the attention cost of maintaining application tracking across multiple universities and deadlines, the energy cost of writing and rewriting statements of purpose, the identity cost of explaining to colleagues and family why you are leaving a stable engineering role, the psychological cost of rejection letters over a six-month waiting period, the delayed income from entering a program instead of advancing your career, and the relationship strain of relocating. The commitment required is not merely financial; it is existential. The question is not “Can I afford the tuition?” but “Can I afford the person I will become in the process?”</p>
+<p><strong>Example 2: Building an Open-Source CLI Tool.</strong> An engineer considers building an open-source command-line interface (CLI) tool for managing AI agent workflows. The visible costs are negligible: a GitHub account, some evenings of coding. The hidden costs include sustained attention over months to reach a usable state, the energy cost of responding to community issues and pull requests, the identity cost of publicly associating your name with a project that may fail, the opportunity cost of not working on other projects, and the psychological cost of maintaining motivation when adoption is slow. The constraint is the engineer’s available attention after a full-time job. The commitment required is not code; it is maintenance. The diagnostic question: “Am I willing to answer GitHub issues on weekends for the next year?”</p>
+<p><strong>Example 3: Writing a Book While Working Full-Time.</strong> The author of this book faces a classic cost structure. The visible costs are time: early mornings, weekends, writing sessions. The hidden costs include: the attention cost of maintaining the book’s conceptual architecture across months of fragmented writing sessions, the energy cost of creative output after a full day of cognitive work, the identity cost of describing oneself as an author when the book is not yet published, the relationship cost of time not spent with family, and the sunk cost of pages written that will be discarded during revision. The constraint is not ideas; it is sustained energy. The commitment is not to finish; the commitment is to remain in the process even when the process is invisible to others.</p>
+<p><strong>Example 4: Building a Personal Knowledge System.</strong> A knowledge worker decides to build a comprehensive personal knowledge management (PKM) system. The visible cost is the subscription to a note-taking tool. The hidden costs include: hundreds of hours of setting up structures that may later be abandoned, the attention cost of maintaining the system, the identity cost of becoming “someone who uses a PKM system” without yet having the results to show for it, and the opportunity cost of time not spent on direct learning or creation. The constraint is the law of diminishing returns: each additional hour of system building yields less marginal value than the hour before. The commitment question is not “Can I set this up?” but “Will I maintain this for three years?”</p>
+</section>
+<section id="chapter-integration" class="level3" data-number="4.0.9">
+<h3 data-number="4.0.9" class="anchored" data-anchor-id="chapter-integration"><span class="header-section-number">4.0.9</span> Chapter Integration</h3>
+<p>This chapter establishes the foundational layer of opportunity evaluation. Before we can assess risk, we must understand cost. Before we can evaluate upside, we must know what we are spending. Cost is the denominator of every opportunity equation. An opportunity that costs everything you have and returns nothing is not an opportunity; it is a sacrifice. An opportunity that costs what you can afford and returns more than you spent is the beginning of value creation.</p>
+<p>The vocabulary of cost — visible and hidden, time and attention, money and identity, constraint and commitment — gives us the precision to move beyond vague assessments like “this is expensive” toward structured evaluations like “this opportunity demands six months of sustained attention, a revision of my professional identity, and a resource budget I have verified I possess.”</p>
+<p>Cost evaluation is the prerequisite for risk evaluation, which follows in Chapter 5. An opportunity whose costs cannot be stated clearly cannot have its risks assessed accurately. The language of cost is the language of honesty with oneself.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter-03.html" class="pagination-link" aria-label="Chapter 3 — Context, Timing, and Window">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 3 — Context, Timing, and Window</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter-05.html" class="pagination-link" aria-label="Chapter 5 — Risk, Uncertainty, and Downside">
+        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 5 — Risk, Uncertainty, and Downside</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
